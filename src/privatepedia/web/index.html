@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privatepedia</title>
+    <link rel="stylesheet" href="/app.css">
+  </head>
+  <body>
+    <main class="layout">
+      <section class="hero">
+        <p class="eyebrow">Local-First Obsidian RAG</p>
+        <h1>Privatepedia</h1>
+        <p class="lede">Query your notes, inspect the evidence, and surface missing connections without sending your knowledge to the cloud.</p>
+      </section>
+
+      <section class="panel controls">
+        <div class="status-row">
+          <button id="reindex">Rebuild Index</button>
+          <div id="status" class="status"></div>
+        </div>
+        <label for="query">Ask your vault</label>
+        <textarea id="query" rows="4" placeholder="What do my notes say about the tradeoffs in my current project?"></textarea>
+        <button id="submit">Run Query</button>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2>Retrieved Knowledge</h2>
+          <p id="retrieved-summary" class="muted">No query yet.</p>
+          <div id="evidence"></div>
+        </article>
+
+        <article class="panel">
+          <h2>Generated Synthesis</h2>
+          <div id="generated" class="stack">
+            <p class="muted">LLM synthesis appears here when enabled.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2>Related Notes</h2>
+          <div id="related" class="stack"></div>
+        </article>
+        <article class="panel">
+          <h2>Missing Links</h2>
+          <div id="missing" class="stack"></div>
+        </article>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "vault_path": "./vault",
+  "index_path": "./data/demo-index.json",
+  "retrieval": {
+    "top_k": 6,
+    "keyword_weight": 0.45,
+    "semantic_weight": 0.35,
+    "structure_weight": 0.2,
+    "snippet_chars": 220
+  },
+  "llm": {
+    "enabled": false,
+    "base_url": "http://127.0.0.1:11434/v1",
+    "model": "qwen2:0.5b",
+    "api_key": "ollama",
+    "timeout_seconds": 30.0,
+    "temperature": 0.2
+  },
+  "journal": {
+    "daily_folder": "Daily",
+    "template_heading": "Daily Summary",
+    "source_label": "Local capture",
+    "auto_reindex": true
+  }
+}
